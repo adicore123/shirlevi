@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #F41B02;
+  --color-brand-cyan: #02DCF4;
+  --color-dark: #1e293b;
+  --font-sans: "Heebo", sans-serif;
+}
+
+/* Custom scrollbar for a polished look */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #02DCF4; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #02b8cc; }
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
